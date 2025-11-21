@@ -1,6 +1,6 @@
 # Главная
 
-![alt text](https://github.com/LetuchiyChemodan/test/blob/main/icon.jpg)
+![alt text](https://github.com/LetuchiyChemodan/test/blob/main/Figma-2-1.png)
 
 > **Примечание:** Тестовое изображение
 
